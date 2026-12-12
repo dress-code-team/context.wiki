@@ -16,4 +16,7 @@
 
 ### 회의록과 결정 사항
 
+- [회의록 양식](https://github.com/dress-code-team/context/wiki/회의록-양식) — 논의한 안건과 후속 작업을 기록할 때 사용합니다.
+- [결정 기록 양식](https://github.com/dress-code-team/context/wiki/결정-기록-양식) — 제품이나 기술 선택의 근거와 적용 범위를 남길 때 사용합니다.
+
 회의록은 위키에 날짜와 주제를 제목으로 기록합니다. 결정한 내용에는 근거와 후속 이슈를 연결합니다. 기획과 API에서 합의가 필요한 항목은 [결정 대기 목록](https://github.com/dress-code-team/context/blob/main/decisions/open-questions.md)에서 확인합니다.
